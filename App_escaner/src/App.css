@@ -1,0 +1,236 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background: #f2f2f2;
+}
+
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+}
+
+.scanner-box {
+  width: 600px;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+
+  color: #520c24;
+
+  font-size: 28px;
+}
+
+.universidad {
+  margin: 8px 0 25px;
+
+  color: #777;
+
+  font-size: 14px;
+}
+
+.estado {
+  margin-bottom: 12px;
+
+  color: #555;
+
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.scanner-input {
+  width: 100%;
+
+  height: 55px;
+
+  padding: 0 15px;
+
+  border: 2px solid #520c24;
+  border-radius: 7px;
+
+  outline: none;
+
+  font-size: 17px;
+
+  text-align: center;
+}
+
+.scanner-input:focus {
+  box-shadow:
+    0 0 0 3px rgba(82, 12, 36, 0.12);
+}
+
+.scanner-input:disabled {
+  background: #f3f3f3;
+}
+
+.ayuda {
+  margin: 10px 0 0;
+
+  color: #999;
+
+  font-size: 12px;
+}
+
+/* RESULTADO */
+
+.resultado {
+  margin-top: 30px;
+
+  padding: 25px;
+
+  border-radius: 10px;
+}
+
+.resultado.valido {
+  background: #eef8f0;
+
+  border: 1px solid #b8d8be;
+}
+
+.resultado.invalido {
+  background: #fff0f1;
+
+  border: 1px solid #e1b5ba;
+}
+
+.icono {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 10px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.valido .icono {
+  background: #d3ebd8;
+
+  color: #28733c;
+}
+
+.invalido .icono {
+  background: #f3d2d5;
+
+  color: #ad2939;
+}
+
+.resultado h2 {
+  margin: 5px 0;
+
+  font-size: 23px;
+}
+
+.valido h2 {
+  color: #28733c;
+}
+
+.invalido h2 {
+  color: #ad2939;
+}
+
+.mensaje {
+  margin: 8px 0 20px;
+
+  color: #555;
+
+  font-size: 14px;
+}
+
+/* DATOS */
+
+.datos-boleto {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+  text-align: left;
+}
+
+.datos-boleto div {
+  padding: 12px;
+
+  background: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+}
+
+.datos-boleto span {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #888;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+}
+
+.datos-boleto strong {
+  color: #333;
+
+  font-size: 14px;
+}
+
+/* BOTÓN */
+
+.resultado button {
+  width: 100%;
+
+  height: 45px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #520c24;
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.resultado button:hover {
+  background: #6b1232;
+}
